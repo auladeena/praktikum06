@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Praktikum Mandiri Pengolah Nilai</title>
+</head>
+<body>
+    <h2>Praktikum Mandiri Pengolah Nilai Mahasiswa</h2>
+    <p>Buka Console (F12) untuk melihat hasilnya.</p>
+
+    <script>
+        const namaMahasiswa = "Nora von nuremberg";
+        const nilaiTugas = 80;
+        const nilaiUTS = 70;
+        const nilaiUAS = 90;
+        const nilaiAkhir = (nilaiTugas * 0.30) + (nilaiUTS * 0.30) + (nilaiUAS * 0.40);
+        
+        let statusKelulusan;
+        if (nilaiAkhir >= 60) {
+            statusKelulusan = "LULUS";
+        } else {
+            statusKelulusan = "TIDAK LULUS";
+        }
+
+        console.log("Nama Mahasiswa :", namaMahasiswa);
+        console.log("Nilai Akhir    :", nilaiAkhir);
+        console.log("Status         :", statusKelulusan);
+    </script>
+</body>
+</html>
